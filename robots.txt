@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gablerule.baltajmn.dev/sitemap.xml
